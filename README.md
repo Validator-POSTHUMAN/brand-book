@@ -10,3 +10,22 @@ Here you can find all the important information about POSTHUMAN branding
   [phmn.svg](https://github.com/Validator-POSTHUMAN/brand-book/blob/main/phmn.svg),
   [phmn.png](https://github.com/Validator-POSTHUMAN/brand-book/blob/main/phmn.png)
 - POSTHUMAN SubDAOs [branding assets](https://github.com/Validator-POSTHUMAN/SubDAOs) 
+
+## SubDAO pictures
+
+Pictures of the POSTHUMAN SubDAOs (copied from their IPFS images on DAO DAO). Direct links for apps:
+
+| SubDAO | Picture |
+|---|---|
+| centrifuge | https://raw.githubusercontent.com/Validator-POSTHUMAN/brand-book/main/subdaos/centrifuge.png |
+| community-english-speakers | https://raw.githubusercontent.com/Validator-POSTHUMAN/brand-book/main/subdaos/community-english-speakers.png |
+| community-ukrainian-speakers | https://raw.githubusercontent.com/Validator-POSTHUMAN/brand-book/main/subdaos/community-ukrainian-speakers.png |
+| content | https://raw.githubusercontent.com/Validator-POSTHUMAN/brand-book/main/subdaos/content.png |
+| cryptobase | https://raw.githubusercontent.com/Validator-POSTHUMAN/brand-book/main/subdaos/cryptobase.jpg |
+| education | https://raw.githubusercontent.com/Validator-POSTHUMAN/brand-book/main/subdaos/education.png |
+| gamefi | https://raw.githubusercontent.com/Validator-POSTHUMAN/brand-book/main/subdaos/gamefi.png |
+| info | https://raw.githubusercontent.com/Validator-POSTHUMAN/brand-book/main/subdaos/info.png |
+| infra | https://raw.githubusercontent.com/Validator-POSTHUMAN/brand-book/main/subdaos/infra.png |
+| merch | https://raw.githubusercontent.com/Validator-POSTHUMAN/brand-book/main/subdaos/merch.png |
+| nft | https://raw.githubusercontent.com/Validator-POSTHUMAN/brand-book/main/subdaos/nft.png |
+| tech | https://raw.githubusercontent.com/Validator-POSTHUMAN/brand-book/main/subdaos/tech.png |
