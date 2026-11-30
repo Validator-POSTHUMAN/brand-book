@@ -11,6 +11,8 @@ Here you can find all the important information about POSTHUMAN branding
   [phmn.png](https://github.com/Validator-POSTHUMAN/brand-book/blob/main/phmn.png)
 - POSTHUMAN SubDAOs [branding assets](https://github.com/Validator-POSTHUMAN/SubDAOs) 
 
+- POSTHUMAN DAS picture: https://raw.githubusercontent.com/Validator-POSTHUMAN/brand-book/main/posthuman-das.png
+
 ## SubDAO pictures
 
 Pictures of the POSTHUMAN SubDAOs (copied from their IPFS images on DAO DAO). Direct links for apps:
