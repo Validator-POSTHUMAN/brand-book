@@ -31,3 +31,11 @@ Pictures of the POSTHUMAN SubDAOs (copied from their IPFS images on DAO DAO). Di
 | merch | https://raw.githubusercontent.com/Validator-POSTHUMAN/brand-book/main/subdaos/merch.png |
 | nft | https://raw.githubusercontent.com/Validator-POSTHUMAN/brand-book/main/subdaos/nft.png |
 | tech | https://raw.githubusercontent.com/Validator-POSTHUMAN/brand-book/main/subdaos/tech.png |
+
+Current SubDAOs (Cosmos Hub):
+
+| SubDAO | Picture |
+|---|---|
+| strategic-new | https://raw.githubusercontent.com/Validator-POSTHUMAN/brand-book/main/subdaos/strategic-new.png |
+| liquidity-new | https://raw.githubusercontent.com/Validator-POSTHUMAN/brand-book/main/subdaos/liquidity-new.png |
+| reputation-new | https://raw.githubusercontent.com/Validator-POSTHUMAN/brand-book/main/subdaos/reputation-new.png |
