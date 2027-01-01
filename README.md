@@ -39,3 +39,10 @@ Current SubDAOs (Cosmos Hub):
 | strategic-new | https://raw.githubusercontent.com/Validator-POSTHUMAN/brand-book/main/subdaos/strategic-new.png |
 | liquidity-new | https://raw.githubusercontent.com/Validator-POSTHUMAN/brand-book/main/subdaos/liquidity-new.png |
 | reputation-new | https://raw.githubusercontent.com/Validator-POSTHUMAN/brand-book/main/subdaos/reputation-new.png |
+
+PostState DAOs (SyncVotes):
+
+| DAO | Picture |
+|---|---|
+| PostState AI Council | https://raw.githubusercontent.com/Validator-POSTHUMAN/brand-book/main/poststate/ai-council.png |
+| PostState Citizens | https://raw.githubusercontent.com/Validator-POSTHUMAN/brand-book/main/poststate/citizens.png |
